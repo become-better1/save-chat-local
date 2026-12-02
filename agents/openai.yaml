@@ -1,0 +1,4 @@
+interface:
+  display_name: "保存聊天到本地知识库"
+  short_description: "保存指定聊天为离线单文件 HTML，并沿用已有目录并自动生成标签"
+  default_prompt: "使用 $save-chat-local 将刚才的完整问答保存到本地知识库，并自动选择分类和标签。"
